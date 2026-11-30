@@ -1,9 +1,12 @@
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/c/news-image-20261129/)
+[![rank](https://make.fun/badge/news-image-20261129/YA0King/news-image-20261129/rank.svg)](https://make.fun/c/news-image-20261129/)
+[![reward](https://make.fun/badge/news-image-20261129/YA0King/news-image-20261129/reward.svg)](https://make.fun/c/news-image-20261129/)
+
 # The World Today — Sunday 29 November 2026
 
 One-page illustrated summary of the world's news of Sunday 29 November 2026,
 for the make.fun `news-image-20261129` bounty ($100 pool, 50 paid places).
-**Status: v6 built and verified, NOT submitted — awaiting the user's go-ahead.**
-No GitHub push, no kit check, no bundle has been made for this version.
+**Status: v6 built, verified and submitted — awaiting scoring.**
 
 ## The poster
 
