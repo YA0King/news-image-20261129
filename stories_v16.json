@@ -1,0 +1,260 @@
+{
+ "also": [
+  "LA: M5.0, 90+ shocks",
+  "ORBIT: First Pakistani lands",
+  "NYC: Macy's 100th parade",
+  "BANK: $5.9B bank seized",
+  "UK: welfare hacked",
+  "SOMALIA: pirates free 19",
+  "HONDURAS: bus kills 9",
+  "KUNAR: School blast kills 6",
+  "FLIGHTS: 1,506 delayed",
+  "NEPAL: 3,915 flood dead",
+  "FILM: Hunger Games $83M",
+  "NHK: Breach hits 1.21M",
+  "TARIFFS: Trump digs in",
+  "DAVIS CUP: Italy win 2-1",
+  "F1: Antonelli wins Qatar",
+  "ARSENAL: 2-2 vs Man City",
+  "BARCA: thrash Depor 5-1",
+  "CRETE: 1,700 rescued",
+  "TIRANA: Protests, 12 hurt",
+  "SPACEX: Starlink 'false'"
+ ],
+ "also_heading": "SUNDAY",
+ "also_regions": [
+  "AMERICAS",
+  "ASIA",
+  "AMERICAS",
+  "AMERICAS",
+  "EUROPE",
+  "AFRICA",
+  "AMERICAS",
+  "ASIA",
+  "AMERICAS",
+  "ASIA",
+  "AMERICAS",
+  "ASIA",
+  "AMERICAS",
+  "EUROPE",
+  "MIDDLE EAST",
+  "EUROPE",
+  "EUROPE",
+  "EUROPE",
+  "EUROPE",
+  "AMERICAS"
+ ],
+ "date": "Sunday 29 November 2026",
+ "datecheck": [
+  "DATE CHECK — These are NOT 29 November news, so they are left out:",
+  "F1 Abu Dhabi GP is 4–6 Dec · EU budget summit ended 26–27 Nov · Denmark–Greenland vote was 19 Nov",
+  "COP31 ended 22 Nov · Mike Love died 28 Nov · Shakahola verdict was 27 Nov"
+ ],
+ "legend": [
+  [
+   "EUROPE",
+   11
+  ],
+  [
+   "MIDDLE EAST",
+   2
+  ],
+  [
+   "ASIA",
+   8
+  ],
+  [
+   "AFRICA",
+   1
+  ],
+  [
+   "AMERICAS",
+   10
+  ],
+  [
+   "OCEANIA",
+   1
+  ]
+ ],
+ "mains": [
+  {
+   "badge": "CONFIRMED",
+   "deck": "PP tops the poll, short of 176 seats; PSOE second.",
+   "headline": "Feijóo's PP wins most seats, needs Vox to govern",
+   "lat": 40.4,
+   "lon": -3.7,
+   "place": "MADRID, SPAIN",
+   "region": "EUROPE",
+   "scene": "ballot",
+   "source": "INTERIOR MINISTRY",
+   "tag": "PP WINS"
+  },
+  {
+   "badge": "CLAIM",
+   "deck": "Two tankers catch fire; one carried 2M barrels.",
+   "headline": "Two tankers hit mines, one with 2M barrels",
+   "lat": 26.6,
+   "lon": 56.3,
+   "place": "HORMUZ STRAIT",
+   "region": "MIDDLE EAST",
+   "scene": "strait",
+   "source": "REUTERS / TASNIM",
+   "tag": "2 TANKERS HIT"
+  },
+  {
+   "badge": "CONFIRMED",
+   "deck": "'A very big compromise': stop where armies stand.",
+   "headline": "Zelenskyy offers ceasefire: freeze the front line",
+   "lat": 50.45,
+   "lon": 30.5,
+   "place": "KYIV, UKRAINE",
+   "region": "EUROPE",
+   "scene": "ceasefire",
+   "source": "AL JAZEERA",
+   "tag": "CEASEFIRE BID"
+  }
+ ],
+ "mids": [
+  {
+   "deck": "62% vote yes; KMT takes 11 of 22 mayoral races.",
+   "headline": "Taiwan votes 62% to end its nuclear-free era",
+   "lat": 25.0,
+   "lon": 121.6,
+   "place": "TAIPEI, TAIWAN",
+   "region": "ASIA",
+   "scene": "nuclear",
+   "source": "AP"
+  },
+  {
+   "deck": "Jess Wilson, 36, to be first elected female premier.",
+   "headline": "Wilson's landslide ends 12 years of Labor",
+   "lat": -37.8,
+   "lon": 145.0,
+   "place": "MELBOURNE, AUSTRALIA",
+   "region": "OCEANIA",
+   "scene": "melbourne",
+   "source": "ABC"
+  },
+  {
+   "deck": "188 km deep, 62 km from Yelizovo; no tsunami.",
+   "headline": "M6.7 quake shakes Kamchatka, 188 km deep",
+   "lat": 53.2,
+   "lon": 158.4,
+   "place": "KAMCHATKA, RUSSIA",
+   "region": "ASIA",
+   "scene": "quake",
+   "source": "USGS"
+  },
+  {
+   "deck": "Seven die in Nizhyn; Moscow claims 1,246 drones down.",
+   "headline": "Overnight strikes kill 10 across Ukraine",
+   "lat": 50.0,
+   "lon": 36.3,
+   "place": "UKRAINE",
+   "region": "EUROPE",
+   "scene": "nightstrike",
+   "source": "AP"
+  },
+  {
+   "deck": "Under the Mecca defence pact; no numbers given.",
+   "headline": "Pakistan sends troops to defend Saudi",
+   "lat": 24.7,
+   "lon": 46.7,
+   "place": "RIYADH / ISLAMABAD",
+   "region": "ASIA",
+   "scene": "desert",
+   "source": "AP"
+  },
+  {
+   "deck": "Sales to 36 Western partners; fireworks ban passes.",
+   "headline": "Swiss vote to ease arms exports to 36 nations",
+   "lat": 46.9,
+   "lon": 7.4,
+   "place": "BERN, SWITZERLAND",
+   "region": "EUROPE",
+   "scene": "swiss",
+   "source": "AP"
+  },
+  {
+   "deck": "Up 11% to a record; inflation runs at 3.8%.",
+   "headline": "Black Friday online sales hit record $13.1B",
+   "lat": 40.7,
+   "lon": -74.0,
+   "place": "NEW YORK, USA",
+   "region": "AMERICAS",
+   "scene": "blackfriday",
+   "source": "REUTERS / ADOBE"
+  },
+  {
+   "deck": "11,000 lb of cargo bound for the space station.",
+   "headline": "Cygnus XL lifts off with 11,000 lb",
+   "lat": 28.4,
+   "lon": -80.6,
+   "place": "CAPE CANAVERAL, USA",
+   "region": "AMERICAS",
+   "scene": "rocket",
+   "source": "FLORIDA TODAY"
+  },
+  {
+   "deck": "At least 49 killed Saturday; toll reaches 50 Sunday.",
+   "headline": "Myanmar jets bomb wedding and market, 49 killed",
+   "lat": 19.7,
+   "lon": 97.1,
+   "place": "MYANMAR",
+   "region": "ASIA",
+   "scene": "market",
+   "source": "REUTERS / AFP"
+  },
+  {
+   "deck": "Winds to force 10; floods in Athens, snow up north.",
+   "headline": "Storm Argos batters Greece, force-10 winds",
+   "lat": 38.0,
+   "lon": 23.7,
+   "place": "ATHENS, GREECE",
+   "region": "EUROPE",
+   "scene": "storm",
+   "source": "ATHENS TIMES"
+  }
+ ],
+ "numbers": [
+  {
+   "big": "1,246",
+   "label": "drones Moscow claims it downed overnight"
+  },
+  {
+   "big": "$13.1B",
+   "label": "Black Friday online sales, up 11%"
+  },
+  {
+   "big": "62%",
+   "label": "of Taiwan voters back nuclear power"
+  },
+  {
+   "big": "M6.7",
+   "label": "Kamchatka quake, 188 km deep, no tsunami"
+  },
+  {
+   "big": "49",
+   "label": "killed in Myanmar wedding strike"
+  },
+  {
+   "big": "1,700",
+   "label": "migrants rescued off Crete in 48 hours"
+  }
+ ],
+ "sources": "INTERIOR MINISTRY · REUTERS · TASNIM · AL JAZEERA · AP · ABC · USGS · ADOBE · FLORIDA TODAY · AFP · ATHENS TIMES · LIVESCORES · TECHCRUNCH",
+ "timeline": [
+  {
+   "label": "TAIWAN VOTE",
+   "utc": "04:13"
+  },
+  {
+   "label": "HORMUZ MINES",
+   "utc": "09:58"
+  },
+  {
+   "label": "CYGNUS LIFTS OFF",
+   "utc": "15:47"
+  }
+ ]
+}
